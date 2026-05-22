@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>탁민우 ♥ 김진희 모바일 청첩장</title>
+
+<!-- 0초 후 즉시 이동 (혹시 JS가 막힌 경우 대비) -->
+<meta http-equiv="refresh" content="0; url=https://takminwoo.github.io/kimjinhee/">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💍</text></svg>">
+
+<!-- Open Graph (혹시 이 페이지 자체가 공유된 경우 대비) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="탁민우 ♥ 김진희 결혼합니다">
+<meta property="og:description" content="2026년 9월 12일 토요일 오전 11시 30분 · 개포동성당">
+<meta property="og:image" content="https://takminwoo.github.io/kimjinhee/photo.jpg">
+<meta property="og:url" content="https://takminwoo.github.io/kimjinhee/">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Noto+Serif+KR:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    height: 100%;
+    background: linear-gradient(180deg, #F7F5F2 0%, #FAF9F7 100%);
+    font-family: 'Noto Serif KR', serif;
+    color: #2C2C2C;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+    text-align: center;
+  }
+  .label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12px;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: #B8956A;
+    margin-bottom: 28px;
+    opacity: 0;
+    animation: fadeUp 0.8s ease-out 0.1s forwards;
+  }
+  .names {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    line-height: 1.4;
+    opacity: 0;
+    animation: fadeUp 0.8s ease-out 0.3s forwards;
+  }
+  .names .amp {
+    font-style: italic;
+    color: #B8956A;
+    display: block;
+    margin: 4px 0;
+    font-size: 24px;
+  }
+  .names-kr {
+    font-size: 14px;
+    font-weight: 300;
+    letter-spacing: 6px;
+    color: #6B6B6B;
+    margin-top: 12px;
+    opacity: 0;
+    animation: fadeUp 0.8s ease-out 0.5s forwards;
+  }
+  .loader {
+    margin: 40px 0 24px;
+    width: 32px;
+    height: 32px;
+    border: 1.5px solid #E8E4DF;
+    border-top-color: #B8956A;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    opacity: 0;
+    animation: spin 1s linear infinite, fadeUp 0.8s ease-out 0.7s forwards;
+  }
+  .msg {
+    font-size: 14px;
+    font-weight: 300;
+    color: #6B6B6B;
+    letter-spacing: 0.5px;
+    opacity: 0;
+    animation: fadeUp 0.8s ease-out 0.9s forwards;
+  }
+  .manual-link {
+    margin-top: 24px;
+    display: inline-block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #B8956A;
+    text-decoration: none;
+    border-bottom: 1px solid #D4BC9A;
+    padding-bottom: 2px;
+    opacity: 0;
+    animation: fadeUp 0.8s ease-out 1.1s forwards;
+  }
+  .manual-link:hover { color: #9d7d56; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="label">Wedding Invitation</div>
+  <div class="names">
+    Minwoo
+    <span class="amp">&</span>
+    Jinhee
+  </div>
+  <div class="names-kr">탁민우 · 김진희</div>
+  <div class="loader"></div>
+  <div class="msg">청첩장으로 이동 중입니다...</div>
+  <a class="manual-link" href="https://takminwoo.github.io/kimjinhee/">자동으로 이동하지 않으면 여기를 눌러주세요</a>
+</div>
+
+<script>
+  // JS 리다이렉트 (가장 빠른 방식)
+  window.location.replace('https://takminwoo.github.io/kimjinhee/');
+</script>
+</body>
+</html>
